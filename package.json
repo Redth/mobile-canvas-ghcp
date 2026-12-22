@@ -30,7 +30,7 @@
     "@ailoha/cli": "0.2.5-preview.7",
     "@github/copilot-sdk": "latest",
     "@modelcontextprotocol/sdk": "1.32.0",
-    "ws": "8.22.0"
+    "ws": "8.23.0"
   },
   "files": [
     "extension.mjs",
